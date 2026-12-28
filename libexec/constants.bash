@@ -1,7 +1,5 @@
-# Shared jq tail for the *-cat tools: drops non-string and empty text
-# parts, skips messages left without text, and renders each remaining
-# message as a role banner followed by an 80-character separator line.
-export __RENDER='
-  | .texts |= map(select(strings and . != ""))
-  | select(.texts | length > 0)
-  | "==== \(.info.role):\n\(.texts | join("\n\n"))\n\n\(80*"=")\n\n"'
+# Absolute path of the libexec directory, resolved at source time so
+# the *-cat functions find their .jq files regardless of the working
+# directory they are invoked from.
+__LIBEXEC="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+export __LIBEXEC
