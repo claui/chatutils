@@ -1,0 +1,32 @@
+{
+  "conv": {
+    "id": "conv-1",
+    "name": "Lorem ipsum",
+    "currNode": "msg-2",
+    "lastModified": 1767225600000
+  },
+  "messages": [
+    {
+      "id": "msg-1",
+      "convId": "conv-1",
+      "role": "user",
+      "type": "text",
+      "content": "Lorem ipsum dolor sit amet?",
+      "timestamp": 1767225600000,
+      "parent": null,
+      "children": ["msg-2"]
+    },
+    {
+      "id": "msg-2",
+      "convId": "conv-1",
+      "role": "assistant",
+      "type": "text",
+      "content": "Consectetur adipiscing elit.",
+      "timestamp": 1767225601000,
+      "parent": "msg-1",
+      "children": [],
+      "thinking": null,
+      "toolCalls": []
+    }
+  ]
+}

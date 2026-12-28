@@ -1,0 +1,55 @@
+{
+  "info": {
+    "id": "ses_example",
+    "title": "Lorem ipsum",
+    "version": "2.0.0",
+    "projectID": "example",
+    "time": { "created": 1767225600000, "updated": 1767225603000 }
+  },
+  "messages": [
+    {
+      "id": "msg-1",
+      "type": "user",
+      "text": "Lorem ipsum dolor sit amet?",
+      "time": { "created": 1767225600000 }
+    },
+    {
+      "id": "msg-2",
+      "type": "assistant",
+      "agent": "build",
+      "model": "example/model",
+      "content": [
+        { "type": "reasoning", "text": "Lorem", "time": { "created": 1767225601000 } },
+        { "type": "text", "text": "Consectetur adipiscing elit." },
+        { "type": "tool", "tool": "example_tool", "state": { "status": "completed" } },
+        { "type": "text", "text": "Sed do eiusmod tempor incididunt." }
+      ],
+      "time": { "created": 1767225601000, "completed": 1767225602000 }
+    },
+    {
+      "id": "msg-3",
+      "type": "system",
+      "text": "Ut enim ad minim veniam.",
+      "time": { "created": 1767225602000 }
+    },
+    {
+      "id": "msg-4",
+      "type": "synthetic",
+      "text": "Quis nostrud exercitation ullamco.",
+      "time": { "created": 1767225602000 }
+    },
+    { "id": "msg-5", "type": "idle" },
+    {
+      "id": "msg-6",
+      "type": "user",
+      "text": "",
+      "time": { "created": 1767225603000 }
+    },
+    {
+      "id": "msg-7",
+      "type": "assistant",
+      "content": [ { "type": "text", "text": "" } ],
+      "time": { "created": 1767225603000 }
+    }
+  ]
+}

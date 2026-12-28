@@ -1,0 +1,60 @@
+{
+  "version": "orpg.3.0",
+  "title": "Lorem ipsum",
+  "characters": {},
+  "artifacts": [],
+  "artifactFiles": [],
+  "artifactFileContents": {},
+  "artifactVersions": [],
+  "messages": {},
+  "items": {
+    "item-1": {
+      "id": "item-1",
+      "messageId": "msg-1",
+      "data": {
+        "type": "message",
+        "role": "user",
+        "content": [
+          { "type": "input_text", "text": "Lorem ipsum dolor sit amet?" }
+        ]
+      }
+    },
+    "item-2": {
+      "id": "item-2",
+      "messageId": "msg-2",
+      "data": {
+        "type": "reasoning",
+        "summary": []
+      }
+    },
+    "item-3": {
+      "id": "item-3",
+      "messageId": "msg-2",
+      "data": {
+        "type": "message",
+        "role": "assistant",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Consectetur adipiscing elit.",
+            "annotations": []
+          },
+          {
+            "type": "output_text",
+            "text": "Sed do eiusmod tempor incididunt.",
+            "annotations": []
+          }
+        ]
+      }
+    },
+    "item-4": {
+      "id": "item-4",
+      "messageId": "msg-2",
+      "data": {
+        "type": "openrouter:web_search",
+        "query": "lorem ipsum"
+      }
+    }
+  }
+}

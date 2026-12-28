@@ -1,0 +1,67 @@
+{
+  "info": {
+    "id": "ses_example",
+    "title": "Lorem ipsum",
+    "version": "1.0.0",
+    "directory": "/tmp/lorem",
+    "projectID": "example",
+    "slug": "lorem-ipsum",
+    "time": { "created": 1767225600000, "updated": 1767225602000 }
+  },
+  "messages": [
+    {
+      "info": {
+        "id": "msg-1",
+        "role": "user",
+        "sessionID": "ses_example",
+        "time": { "created": 1767225600000 }
+      },
+      "parts": [
+        {
+          "id": "part-1",
+          "messageID": "msg-1",
+          "sessionID": "ses_example",
+          "type": "text",
+          "synthetic": false,
+          "text": "Lorem ipsum dolor sit amet?"
+        }
+      ]
+    },
+    {
+      "info": {
+        "id": "msg-2",
+        "role": "assistant",
+        "sessionID": "ses_example",
+        "agent": "build",
+        "model": "example/model",
+        "time": { "created": 1767225601000, "completed": 1767225602000 }
+      },
+      "parts": [
+        { "id": "part-2", "type": "step-start" },
+        {
+          "id": "part-3",
+          "messageID": "msg-2",
+          "sessionID": "ses_example",
+          "type": "text",
+          "synthetic": false,
+          "text": "Consectetur adipiscing elit."
+        },
+        {
+          "id": "part-4",
+          "type": "tool",
+          "tool": "example_tool",
+          "state": { "status": "completed" }
+        },
+        {
+          "id": "part-5",
+          "messageID": "msg-2",
+          "sessionID": "ses_example",
+          "type": "text",
+          "synthetic": false,
+          "text": "Sed do eiusmod tempor incididunt."
+        },
+        { "id": "part-6", "type": "step-finish" }
+      ]
+    }
+  ]
+}

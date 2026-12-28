@@ -1,0 +1,53 @@
+{
+  "version": "orpg.2.0",
+  "title": "Lorem ipsum",
+  "characters": {},
+  "artifacts": [],
+  "artifactFiles": [],
+  "artifactFileContents": {},
+  "artifactVersions": [],
+  "messages": {
+    "msg-1": {
+      "id": "msg-1",
+      "type": "user",
+      "content": "Lorem ipsum dolor sit amet?",
+      "contentType": "text",
+      "characterId": "char-1",
+      "createdAt": 1767225600000,
+      "updatedAt": 1767225600000,
+      "isCollapsed": false,
+      "isEdited": false,
+      "isGenerating": false,
+      "isRetrying": false
+    },
+    "msg-2": {
+      "id": "msg-2",
+      "type": "assistant",
+      "content": "Consectetur adipiscing elit.",
+      "contentType": "text",
+      "characterId": "char-1",
+      "parentMessageId": "msg-1",
+      "reasoning": "",
+      "createdAt": 1767225601000,
+      "updatedAt": 1767225601000,
+      "isCollapsed": false,
+      "isEdited": false,
+      "isGenerating": false,
+      "isRetrying": false
+    },
+    "msg-3": {
+      "id": "msg-3",
+      "type": "assistant",
+      "content": "",
+      "contentType": "text",
+      "characterId": "char-1",
+      "parentMessageId": "msg-2",
+      "createdAt": 1767225602000,
+      "updatedAt": 1767225602000,
+      "isCollapsed": false,
+      "isEdited": false,
+      "isGenerating": false,
+      "isRetrying": false
+    }
+  }
+}

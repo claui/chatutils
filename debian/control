@@ -1,0 +1,21 @@
+Source: chatutils
+Section: utils
+Priority: optional
+Maintainer: Claudia Pellegrino <clau@tiqua.de>
+Build-Depends: bats <!nocheck>,
+               bats-assert <!nocheck>,
+               debhelper-compat (= 13),
+               dh-exec,
+               python3-myst-parser,
+               python3-sphinx
+Standards-Version: 4.5.1
+Homepage: https://github.com/claui/chatutils
+Vcs-Browser: https://github.com/claui/chatutils
+Vcs-Git: https://github.com/claui/chatutils.git
+Rules-Requires-Root: no
+
+Package: chatutils
+Architecture: all
+Depends: ${misc:Depends}
+Description: CLI tool suite for managing chat transcripts and exported agent sessions
+ This package installs the utility and documentation.

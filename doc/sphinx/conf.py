@@ -1,0 +1,62 @@
+# Configuration file for the Sphinx documentation builder.
+#
+# For the full list of built-in configuration values, see the documentation:
+# https://www.sphinx-doc.org/en/master/usage/configuration.html
+
+# -- Project information -----------------------------------------------------
+# https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
+
+project = "chatutils"
+author = "Claudia Pellegrino <clau@tiqua.de>"
+description = "CLI tool suite for managing chat transcripts and exported agent sessions"
+
+# -- General configuration ---------------------------------------------------
+# https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
+
+extensions = [
+    "myst_parser",
+    "sphinx.ext.autodoc",
+    "sphinx.ext.napoleon",
+]
+
+myst_enable_extensions = [
+    "deflist",
+]
+
+templates_path = []
+exclude_patterns = []
+
+# Man page output
+
+man_pages = [
+    (
+        "kiro-cat",
+        "kiro-cat",
+        "render Kiro CLI session exports as plain-text chat transcripts",
+        [author],
+        1,
+    ),
+    (
+        "llama-cat",
+        "llama-cat",
+        "render llama.cpp web UI conversation exports as plain-text chat transcripts",
+        [author],
+        1,
+    ),
+    (
+        "opencode-cat",
+        "opencode-cat",
+        "render OpenCode agent session exports as plain-text chat transcripts",
+        [author],
+        1,
+    ),
+    (
+        "openrouter-cat",
+        "openrouter-cat",
+        "render OpenRouter Playground conversation exports as plain-text chat transcripts",
+        [author],
+        1,
+    ),
+]
+
+man_show_urls = True

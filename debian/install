@@ -1,0 +1,11 @@
+#!/usr/bin/dh-exec
+
+# Library files and internal binstubs
+bin/* usr/share/chatutils/bin/
+libexec/* usr/share/chatutils/libexec/
+
+# External binstubs
+debian/local/binstub => usr/bin/kiro-cat
+debian/local/binstub => usr/bin/llama-cat
+debian/local/binstub => usr/bin/opencode-cat
+debian/local/binstub => usr/bin/openrouter-cat
