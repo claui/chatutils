@@ -1,0 +1,9 @@
+[Unit]
+Description=Runs %N.service after downloading a Kiro chat transcript
+
+[Path]
+PathExistsGlob=%h/Downloads/*.kiro.session.json
+TriggerLimitIntervalSec=0
+
+[Install]
+WantedBy=paths.target

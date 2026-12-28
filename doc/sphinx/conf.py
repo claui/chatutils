@@ -57,6 +57,27 @@ man_pages = [
         [author],
         1,
     ),
+    (
+        "spool-kiro-exports",
+        "spool-kiro-exports",
+        "import exported Kiro chat transcripts into the chats repository (systemd-triggered)",
+        [author],
+        1,
+    ),
+    (
+        "spool-opencode-exports",
+        "spool-opencode-exports",
+        "import exported OpenCode agent sessions into the chats repository (systemd-triggered)",
+        [author],
+        1,
+    ),
+    (
+        "spool-openrouter-exports",
+        "spool-openrouter-exports",
+        "import exported OpenRouter conversations into the chats repository (systemd-triggered)",
+        [author],
+        1,
+    ),
 ]
 
 man_show_urls = True

@@ -10,3 +10,6 @@ Welcome to chatutils's documentation!
    llama-cat
    opencode-cat
    openrouter-cat
+   spool-kiro-exports
+   spool-opencode-exports
+   spool-openrouter-exports

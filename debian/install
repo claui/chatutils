@@ -9,3 +9,10 @@ debian/local/binstub => usr/bin/kiro-cat
 debian/local/binstub => usr/bin/llama-cat
 debian/local/binstub => usr/bin/opencode-cat
 debian/local/binstub => usr/bin/openrouter-cat
+debian/local/binstub => usr/bin/spool-kiro-exports
+debian/local/binstub => usr/bin/spool-opencode-exports
+debian/local/binstub => usr/bin/spool-openrouter-exports
+
+# systemd user units (dh_installsystemduser handles enable/disable)
+contrib/systemd/user/*.path usr/lib/systemd/user/
+contrib/systemd/user/*.service usr/lib/systemd/user/

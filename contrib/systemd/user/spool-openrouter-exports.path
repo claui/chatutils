@@ -1,0 +1,9 @@
+[Unit]
+Description=Runs %N.service after downloading an OpenRouter chat transcript
+
+[Path]
+PathExistsGlob=%h/Downloads/OpenRouter Chat *.json
+TriggerLimitIntervalSec=0
+
+[Install]
+WantedBy=paths.target

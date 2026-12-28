@@ -1,0 +1,9 @@
+[Unit]
+Description=Runs %N.service after downloading an OpenCode chat transcript
+
+[Path]
+PathExistsGlob=/tmp/session-*-*-*-*-*.json
+TriggerLimitIntervalSec=0
+
+[Install]
+WantedBy=paths.target
