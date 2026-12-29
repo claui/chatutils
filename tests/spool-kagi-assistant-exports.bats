@@ -42,8 +42,12 @@ load test_helper
     "${FIXTURES}/kagi-assistant-v1.json"
   assert_success
   assert_output 'Lorem ipsum'
+  # Workaround for jqlang/jq#3597.
+  # See `spool-kagi-assistant-exports.bash` for details.
+  # Remove this workaround once jq version 1.8.3 or higher has been
+  # released and has landed on extra.
   run jq -r -L "${PROJECT_ROOT}/libexec" \
-    'include "spool-kagi-assistant-exports"; model_name' \
+    'include "spool-kagi-assistant-exports"; include "llm-friendly-names"; model_name' \
     "${FIXTURES}/kagi-assistant-v1.json"
   assert_success
   assert_output 'Gemini 3.1 Flash Lite'
@@ -51,8 +55,12 @@ load test_helper
 
 @test "model_name maps a sunset (null) model to Unknown model" {
   load_framework spool-kagi-assistant-exports
+  # Workaround for jqlang/jq#3597.
+  # See `spool-kagi-assistant-exports.bash` for details.
+  # Remove this workaround once jq version 1.8.3 or higher has been
+  # released and has landed on extra.
   run jq -r -L "${PROJECT_ROOT}/libexec" \
-    'include "spool-kagi-assistant-exports"; model_name' <<< '{
+    'include "spool-kagi-assistant-exports"; include "llm-friendly-names"; model_name' <<< '{
       "messages": [
         { "role": "user", "content": "Lorem ipsum dolor sit amet?" },
         { "role": "assistant", "content": "Consectetur.", "model_name": null }
@@ -64,8 +72,12 @@ load test_helper
 
 @test "model_name passes an unmapped slug through unchanged" {
   load_framework spool-kagi-assistant-exports
+  # Workaround for jqlang/jq#3597.
+  # See `spool-kagi-assistant-exports.bash` for details.
+  # Remove this workaround once jq version 1.8.3 or higher has been
+  # released and has landed on extra.
   run jq -r -L "${PROJECT_ROOT}/libexec" \
-    'include "spool-kagi-assistant-exports"; model_name' <<< '{
+    'include "spool-kagi-assistant-exports"; include "llm-friendly-names"; model_name' <<< '{
       "messages": [
         { "role": "assistant", "content": "Elit.", "model_name": "some-future-model" }
       ]

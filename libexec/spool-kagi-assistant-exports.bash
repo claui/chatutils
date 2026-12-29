@@ -15,7 +15,17 @@ function __spool_kagi_assistant_exports {
       chat_logs+=( "${candidate}" )
     fi
   done
-  __spool_exports 'include "spool-kagi-assistant-exports";' '.kagi-assistant.session.json' "${chat_logs[@]}"
+  # Workaround for jqlang/jq#3597: add the transitive closure of the
+  # include tree (`include "llm-friendly-names";`).
+  # Remove this workaround once jq version 1.8.3 or higher has been
+  # released and has landed on extra.
+  # See also:
+  # - https://github.com/jqlang/jq/issues/3597
+  # - https://github.com/jqlang/jq/issues/3636
+  __spool_exports \
+    'include "spool-kagi-assistant-exports"; include "llm-friendly-names";' \
+    '.kagi-assistant.session.json' \
+    "${chat_logs[@]}"
 }
 
 export -f __spool_kagi_assistant_exports
