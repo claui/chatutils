@@ -1,5 +1,6 @@
 {
   "anthropic/claude-opus-5.5": "Claude Opus 5.5",
+  "anthropic/claude-sonnet-4": "Claude Sonnet 4",
   "claude-opus-5": "Claude Opus 5",
   "deepseek/deepseek-v4.1-flash-1214": "DeepSeek V4.1 Flash 1214",
   "gemini-3-1-flash-lite": "Gemini 3.1 Flash Lite",
