@@ -29,4 +29,4 @@ llama-cat conversation.json
 
 ## See also
 
-kiro-cat(1), opencode-cat(1), openrouter-cat(1)
+kagi-assistant-cat(1), opencode-cat(1), openrouter-cat(1)

@@ -1,0 +1,20 @@
+[Unit]
+Description=Move exported Kagi Assistant chat logs to the chats repository
+
+# Manual kill switch
+ConditionPathExists=!%h/Downloads/.systemd-ignore-path
+
+StartLimitBurst=5
+StartLimitIntervalSec=20
+
+[Service]
+Type=exec
+Environment=DBUS_SESSION_BUS_ADDRESS=unix:path=%t/bus
+
+# Fail if we’re not on the main branch, then import each exported chat log
+ExecStart=/usr/bin/spool-kagi-assistant-exports
+
+# Sleep for a few seconds to coalesce repeated changes
+ExecStopPost=/usr/bin/sleep 5
+
+TimeoutStartSec=20

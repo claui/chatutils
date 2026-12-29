@@ -30,4 +30,4 @@ kiro-cat session.json
 
 ## See also
 
-llama-cat(1), opencode-cat(1), openrouter-cat(1)
+kagi-assistant-cat(1), llama-cat(1), opencode-cat(1), openrouter-cat(1)

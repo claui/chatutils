@@ -1,7 +1,9 @@
+build/man/kagi-assistant-cat.1
 build/man/kiro-cat.1
 build/man/llama-cat.1
 build/man/opencode-cat.1
 build/man/openrouter-cat.1
+build/man/spool-kagi-assistant-exports.1
 build/man/spool-kiro-exports.1
 build/man/spool-opencode-exports.1
 build/man/spool-openrouter-exports.1

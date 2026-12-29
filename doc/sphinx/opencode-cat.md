@@ -36,4 +36,4 @@ opencode session export | opencode-cat
 
 ## See also
 
-kiro-cat(1), llama-cat(1), openrouter-cat(1)
+kagi-assistant-cat(1), kiro-cat(1), llama-cat(1), openrouter-cat(1)

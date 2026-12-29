@@ -5,10 +5,12 @@ bin/* usr/share/chatutils/bin/
 libexec/* usr/share/chatutils/libexec/
 
 # External binstubs
+debian/local/binstub => usr/bin/kagi-assistant-cat
 debian/local/binstub => usr/bin/kiro-cat
 debian/local/binstub => usr/bin/llama-cat
 debian/local/binstub => usr/bin/opencode-cat
 debian/local/binstub => usr/bin/openrouter-cat
+debian/local/binstub => usr/bin/spool-kagi-assistant-exports
 debian/local/binstub => usr/bin/spool-kiro-exports
 debian/local/binstub => usr/bin/spool-opencode-exports
 debian/local/binstub => usr/bin/spool-openrouter-exports

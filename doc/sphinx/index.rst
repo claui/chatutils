@@ -6,10 +6,12 @@ Welcome to chatutils's documentation!
    :caption: Contents:
 
    usage
+   kagi-assistant-cat
    kiro-cat
    llama-cat
    opencode-cat
    openrouter-cat
+   spool-kagi-assistant-exports
    spool-kiro-exports
    spool-opencode-exports
    spool-openrouter-exports

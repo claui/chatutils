@@ -3,6 +3,7 @@
 # Synopsis
 
 ```shell
+kagi-assistant-cat [OPTION]... [FILE]...
 kiro-cat [OPTION]... [FILE]...
 llama-cat [OPTION]... [FILE]...
 opencode-cat [OPTION]... [FILE]...
@@ -18,6 +19,9 @@ separator line of 80 `=` characters. With no `FILE`, each tool reads
 standard input.
 
 The tools differ in the export formats they accept:
+
+`kagi-assistant-cat`
+: Kagi Assistant conversation exports (format version 1).
 
 `kiro-cat`
 : Kiro CLI session exports (`kiro-session-export-v1`).
@@ -36,7 +40,7 @@ and v3 (`orpg.3.0`), detected automatically per file.
 
 # Flags
 
-The following flags are supported by all four tools:
+The following flags are supported by all five tools:
 
 ## `-V`, `--version`
 

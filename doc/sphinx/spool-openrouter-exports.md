@@ -41,4 +41,4 @@ watcher (a manual kill switch).
 
 ## See also
 
-spool-kiro-exports(1), spool-opencode-exports(1), openrouter-cat(1)
+spool-kagi-assistant-exports(1), spool-kiro-exports(1), spool-opencode-exports(1), openrouter-cat(1)

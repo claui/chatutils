@@ -30,6 +30,13 @@ exclude_patterns = []
 
 man_pages = [
     (
+        "kagi-assistant-cat",
+        "kagi-assistant-cat",
+        "render Kagi Assistant conversation exports as plain-text chat transcripts",
+        [author],
+        1,
+    ),
+    (
         "kiro-cat",
         "kiro-cat",
         "render Kiro CLI session exports as plain-text chat transcripts",
@@ -54,6 +61,13 @@ man_pages = [
         "openrouter-cat",
         "openrouter-cat",
         "render OpenRouter Playground conversation exports as plain-text chat transcripts",
+        [author],
+        1,
+    ),
+    (
+        "spool-kagi-assistant-exports",
+        "spool-kagi-assistant-exports",
+        "import exported Kagi Assistant conversations into the chats repository (systemd-triggered)",
         [author],
         1,
     ),

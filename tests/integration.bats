@@ -11,6 +11,12 @@ setup() {
   cd "${TEST_TMP}" || return 1
 }
 
+@test "kagi-assistant-cat stub renders a transcript from any working directory" {
+  run "${PROJECT_ROOT}/bin/kagi-assistant-cat" "${FIXTURES}/kagi-assistant-v1.json"
+  assert_success
+  assert_output --partial '==== user:'
+}
+
 @test "kiro-cat stub renders a transcript from any working directory" {
   run "${PROJECT_ROOT}/bin/kiro-cat" "${FIXTURES}/kiro-v1.json"
   assert_success
@@ -36,7 +42,7 @@ setup() {
 }
 
 @test "--version works through every stub" {
-  for tool in kiro-cat llama-cat opencode-cat openrouter-cat; do
+  for tool in kagi-assistant-cat kiro-cat llama-cat opencode-cat openrouter-cat; do
     run "${PROJECT_ROOT}/bin/${tool}" --version
     assert_success
     assert_output --partial "${tool} v0.1.0"
@@ -44,7 +50,7 @@ setup() {
 }
 
 @test "unknown options fail through every stub" {
-  for tool in kiro-cat llama-cat opencode-cat openrouter-cat; do
+  for tool in kagi-assistant-cat kiro-cat llama-cat opencode-cat openrouter-cat; do
     run "${PROJECT_ROOT}/bin/${tool}" --bogus
     assert_failure
     assert_output --partial 'Unknown option'

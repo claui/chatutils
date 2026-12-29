@@ -35,4 +35,4 @@ openrouter-cat conversation.json
 
 ## See also
 
-kiro-cat(1), llama-cat(1), opencode-cat(1)
+kagi-assistant-cat(1), kiro-cat(1), llama-cat(1), opencode-cat(1)

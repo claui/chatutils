@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "exported_at": "2026-01-01T00:02:00.000Z",
+  "conversation": {
+    "title": "Lorem ipsum",
+    "model_name": "gemini-3-1-flash-lite",
+    "is_saved": true,
+    "is_shared": false,
+    "created_at": "2026-01-01T00:00:00.000000"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "Lorem ipsum dolor sit amet?",
+      "created_at": "2026-01-01T00:00:00.000000"
+    },
+    {
+      "role": "assistant",
+      "content": "Consectetur adipiscing elit.",
+      "model_name": "gemini-3-1-flash-lite",
+      "model_version": "gemini-3.1-flash-lite",
+      "tokens_per_second": 100,
+      "tokens": 10,
+      "cost_usd": 0.0001,
+      "duration_ms": 100,
+      "created_at": "2026-01-01T00:00:01.000000",
+      "references": []
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "model_name": "gemini-3-1-flash-lite",
+      "model_version": "gemini-3.1-flash-lite",
+      "tokens_per_second": 100,
+      "tokens": 0,
+      "cost_usd": 0,
+      "duration_ms": 100,
+      "created_at": "2026-01-01T00:00:02.000000",
+      "references": []
+    }
+  ]
+}

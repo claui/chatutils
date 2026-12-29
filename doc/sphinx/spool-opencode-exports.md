@@ -41,4 +41,4 @@ Creating `/tmp/.systemd-ignore-path` temporarily disables the watcher
 
 ## See also
 
-spool-kiro-exports(1), spool-openrouter-exports(1), opencode-cat(1)
+spool-kagi-assistant-exports(1), spool-kiro-exports(1), spool-openrouter-exports(1), opencode-cat(1)
