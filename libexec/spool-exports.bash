@@ -6,6 +6,7 @@
 # transcripts and delegate the import loop to __spool_exports.
 
 source libexec/constants.bash
+source libexec/llm-friendly-names.bash
 
 # __spool_exports <jq-include> <target-suffix> <chat-log>...
 #

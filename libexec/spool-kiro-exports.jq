@@ -4,13 +4,14 @@
 # creation date, model short name and conversation title live under
 # `.metadata`.
 
+include "llm-friendly-names";
+
 def created_date:
   .metadata.created_at[:10];
 
 def model_name:
-  .metadata.session_state.rts_model_state.model_info.model_name as $slug
-  | { "claude-opus-5": "Claude Opus 5" }
-  | (.[$slug] // $slug);
+  .metadata.session_state.rts_model_state.model_info.model_name
+  | llm_friendly_name;
 
 def title:
   .metadata.title;

@@ -4,6 +4,9 @@
 bin/* usr/share/chatutils/bin/
 libexec/* usr/share/chatutils/libexec/
 
+# Shared data files, e.g. configuration defaults
+share/* usr/share/chatutils/
+
 # External binstubs
 debian/local/binstub => usr/bin/kagi-assistant-cat
 debian/local/binstub => usr/bin/kiro-cat

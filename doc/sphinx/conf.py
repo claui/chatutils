@@ -92,6 +92,13 @@ man_pages = [
         [author],
         1,
     ),
+    (
+        "llm-friendly-names",
+        "llm-friendly-names",
+        "model slug to friendly-name map for the chatutils spool tools",
+        [author],
+        5,
+    ),
 ]
 
 man_show_urls = True

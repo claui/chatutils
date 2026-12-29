@@ -2,26 +2,19 @@
 #
 # Kagi Assistant conversation export format (version 1): the creation
 # date and title live under `.conversation`, and the model is the most
-# frequent assistant `.model_name` (mapped to a short name). Kagi sets
-# `.model_name` to null once a model has been sunset, which maps to
-# "Unknown model".
+# frequent assistant `.model_name` (mapped to a friendly name). Kagi sets
+# `.model_name` to null once a model has been sunset; the shared
+# friendly-name resolver files such conversations as "Unknown model".
+
+include "llm-friendly-names";
 
 def created_date:
   .conversation.created_at[:10];
 
 def model_name:
-  (
-    [ .messages[] | select(.role == "assistant") | .model_name ]
-    | group_by(.) | max_by(length)[0]
-  ) as $slug
-  | if $slug == null then "Unknown model"
-    else
-      {
-        "gemini-3-1-flash-lite": "Gemini 3.1 Flash Lite",
-        "gemini-3-flash-thinking": "Gemini 3 Flash Thinking"
-      }
-      | (.[$slug] // $slug)
-    end;
+  [ .messages[] | select(.role == "assistant") | .model_name ]
+  | group_by(.) | max_by(length)[0]
+  | llm_friendly_name;
 
 def title:
   .conversation.title;

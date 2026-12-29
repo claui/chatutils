@@ -15,3 +15,4 @@ Welcome to chatutils's documentation!
    spool-kiro-exports
    spool-opencode-exports
    spool-openrouter-exports
+   llm-friendly-names
